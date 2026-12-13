@@ -9,7 +9,7 @@ perc_pre-alpha: 55
 perc_beta: 14
 help-wanted: 11
 most-recent:
-  title: Programming with GAP
-  url: https://github.com/carpentries-incubator/gap-lesson
-  isodatetime: 2026-12-08T12:27:39
-recently-updated: 7
+  title: Data Harvesting for Agriculture
+  url: https://github.com/carpentries-incubator/data-harvesting-for-agriculture
+  isodatetime: 2026-12-13T17:40:09
+recently-updated: 8
